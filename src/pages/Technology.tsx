@@ -11,7 +11,7 @@ export default function Technology() {
     {
       icon: Cpu,
       title: 'Advanced Flight Controllers',
-      description: 'Custom-designed flight control systems with real-time processing capabilities and autonomous navigation features.',
+      description: 'Flight control systems with real-time processing capabilities and autonomous navigation features.',
       features: ['Real-time Processing', 'Autonomous Navigation', 'Sensor Fusion', 'Fail-safe Systems'],
     },
     {

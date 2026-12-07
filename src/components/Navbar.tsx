@@ -20,6 +20,7 @@ export default function Navbar() {
 
   const navItems = [
     { name: 'Home', path: '/' },
+    { name: 'CDMP', path: '/products/cdmp' },
     { name: 'About', path: '/about' },
     { name: 'Solutions', path: '/solutions' },
     { name: 'Technology', path: '/technology' },
@@ -53,8 +54,8 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Menu */}
-          <div className="hidden md:block">
-            <div className="ml-10 flex items-center space-x-8">
+          <div className="hidden xl:block">
+            <div className="ml-10 flex items-center space-x-4">
               {navItems.map((item) => (
                 <Link
                   key={item.name}
@@ -74,8 +75,8 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="md:hidden">
-            <motion.button
+          <div className="xl:hidden">
+            <motion.button aria-label="Toggle navigation" aria-expanded={isOpen}
               onClick={() => setIsOpen(!isOpen)}
               whileTap={{ scale: 0.9 }}
               className={`p-2 rounded-md transition-colors ${
@@ -93,7 +94,7 @@ export default function Navbar() {
         <AnimatePresence>
           {isOpen && (
             <motion.div
-              className="md:hidden"
+              className="xl:hidden max-h-[80vh] overflow-y-auto"
               initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}

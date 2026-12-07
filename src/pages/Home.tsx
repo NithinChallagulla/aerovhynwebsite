@@ -18,7 +18,7 @@ export default function Home() {
     icon: Plane,
     title: "UAV Design",
     description:
-      "Custom drone solutions for everything from surveillance to delivery.",
+      "Drone design and development for aerial monitoring and delivery.",
   },
   {
     icon: Shield,
@@ -34,15 +34,15 @@ export default function Home() {
   },
   {
     icon: Plane,
-    title: "Custom Drone Solutions",
+    title: "Drone Fleet Monitoring",
     description:
-      "Tailor-made drone technologies designed for specific industry needs and applications.",
+      "Our flagship product, CDMP, is designed to bring multiple drone feeds into one dashboard.",
   },
   {
     icon: Cpu,
-    title: "Curated AI Solutions",
+    title: "Computer Vision",
     description:
-      "AI-driven systems customized to optimize performance, automation, and decision-making.",
+      "Video analysis for traffic monitoring and helmet detection.",
   },
   {
     icon: Shield,
@@ -64,7 +64,7 @@ export default function Home() {
         <title>AEROVHYN TECHNOLOGIES – Smart Tech, Smarter World</title>
         <meta
           name="description"
-          content="Leading UAV & aerospace innovator. Specialising in drone tech, surveillance systems and embedded intelligence."
+          content="Discover CDMP, Aerovhyn’s flagship drone monitoring platform, and our work in UAV technology and embedded systems."
         />
       </Helmet>
 
@@ -105,7 +105,7 @@ export default function Home() {
       </div>
 
       <h2
-        className="text-4xl sm:text-6xl font-heading font-bold text-white tracking-wide opacity-0 animate-slide-in-right"
+        className="text-3xl text-center sm:text-4xl lg:text-6xl font-heading font-bold text-white tracking-wide opacity-0 animate-slide-in-right"
         style={{
           animationDelay: "0.8s",
           animationFillMode: "forwards",
@@ -116,20 +116,19 @@ export default function Home() {
     </div>
 
     {/* Main Heading - Moved Lower */}
-    <div className="mt-56 text-center max-w-4xl">
+    <div className="mt-16 pb-28 text-center max-w-4xl">
       
 
       <p className="mt-8 text-lg sm:text-xl text-gray-300 leading-relaxed max-w-3xl mx-auto">
-        Pioneering the future of aerospace technology with innovative UAV
-        solutions and intelligent embedded systems.
+        Our flagship product, the Centralized Drone Monitoring Portal (CDMP), is designed to give operations teams one view of their drone fleet.
       </p>
 
       <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
         <Link
-          to="/about"
+          to="/products/cdmp"
           className="inline-flex items-center justify-center px-10 py-4 rounded-lg font-semibold text-white bg-highlight shadow-lg transition-all duration-300 hover:scale-105 hover:bg-highlight/80"
         >
-          Learn More
+          Explore CDMP
           <ArrowRight className="ml-3 h-5 w-5" />
         </Link>
 
@@ -156,11 +155,10 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <header className="text-center mb-20">
             <h2 className="text-4xl font-heading font-bold text-white mb-4">
-              Our Core Services
+              Our Engineering Capabilities
             </h2>
             <p className="text-xl text-gray-400 max-w-3xl mx-auto">
-              Cutting-edge aerospace solutions that transform industries and
-              drive innovation.
+              The engineering behind our drones, embedded systems and monitoring software.
             </p>
           </header>
 
@@ -223,8 +221,7 @@ export default function Home() {
               Ready to Innovate with Us?
             </h2>
             <p className="text-xl text-gray-200 mb-10 max-w-2xl mx-auto">
-              Join us in shaping the future of aerospace technology. Let’s
-              discuss your next project.
+              Talk to our team about CDMP, drone operations or embedded systems.
             </p>
             <Link
               to="/contact"

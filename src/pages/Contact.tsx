@@ -1,3 +1,4 @@
+import { useSearchParams } from 'react-router-dom';
 import { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useForm } from 'react-hook-form';
@@ -13,6 +14,7 @@ interface ContactForm {
 }
 
 export default function Contact() {
+  const [params] = useSearchParams();
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
   const { register, handleSubmit, formState: { errors }, reset } = useForm<ContactForm>();
 
@@ -163,7 +165,7 @@ export default function Contact() {
 
                 <div>
                   <label className="block text-sm font-medium text-gray-300 mb-2">Subject *</label>
-                  <input type="text" {...register('subject', { required: 'Subject is required' })} className="w-full px-4 py-3 border border-gray-600 bg-gray-700 rounded-lg text-white focus:ring-2 focus:ring-highlight" placeholder="What is this regarding?" />
+                  <input type="text" defaultValue={params.get("demo") === "cdmp" ? "CDMP demo request" : ""} {...register('subject', { required: 'Subject is required' })} className="w-full px-4 py-3 border border-gray-600 bg-gray-700 rounded-lg text-white focus:ring-2 focus:ring-highlight" placeholder="What is this regarding?" />
                   {errors.subject && <p className="text-red-400 text-sm mt-1 flex items-center"><AlertCircle className="h-4 w-4 mr-1" />{errors.subject.message}</p>}
                 </div>
 

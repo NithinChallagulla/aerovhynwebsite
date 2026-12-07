@@ -237,16 +237,16 @@ export default function Solutions() {
       <section className="py-20 bg-gradient-to-r from-primary to-accent text-center relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 bg-[url('/patterns/grid.svg')] animate-pulse" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl font-heading font-bold text-white mb-6">Looking for a Mission-Critical Solution?</h2>
+          <h2 className="text-4xl font-heading font-bold text-white mb-6">Managing multiple drone feeds?</h2>
           <p className="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
-            Aerovhyn Technologies delivers customized AI, drone, and operational intelligence solutions tailored to your mission requirements.
+            Explore how CDMP brings live video and flight information together for operations teams.
           </p>
           <Link
-            to="/contact"
+            to="/products/cdmp"
             className="inline-flex items-center px-8 py-4 bg-highlight text-white font-semibold rounded-lg hover:bg-highlight/90 transition-transform duration-300 hover:scale-105 shadow-lg"
           >
             <Plane className="mr-2 h-5 w-5" />
-            Request Custom Solution
+            Explore CDMP
           </Link>
         </div>
       </section>

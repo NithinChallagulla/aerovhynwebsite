@@ -80,12 +80,12 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h3 className="text-lg font-heading font-semibold mb-4">Services</h3>
+            <h3 className="text-lg font-heading font-semibold mb-4">Products &amp; Engineering</h3>
             <ul className="space-y-2 text-gray-300 text-sm">
+              <li><Link className="hover:text-cyan-300" to="/products/cdmp">CDMP · Drone Monitoring</Link></li>
               <li>UAV Design & Development</li>
               <li>Surveillance Systems</li>
               <li>Embedded Solutions</li>
-              <li>Aerospace Consulting</li>
             </ul>
           </div>
 
