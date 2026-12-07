@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
-import { Plane, Zap } from 'lucide-react';
+import { Plane, Shield, Package, Zap, Download, Eye } from 'lucide-react';
 
 
 export default function Solutions() {
@@ -235,6 +235,7 @@ export default function Solutions() {
 
       {/* ───────── CTA ───────── */}
       <section className="py-20 bg-gradient-to-r from-primary to-accent text-center relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10 bg-[url('/patterns/grid.svg')] animate-pulse" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-4xl font-heading font-bold text-white mb-6">Looking for a Mission-Critical Solution?</h2>
           <p className="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
