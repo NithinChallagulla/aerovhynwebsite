@@ -1,36 +1,385 @@
-/* Tailwind setup */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-/* ─────────────── Flip-card animation (add only once) ─────────────── */
-.card-flip {
-  perspective: 1000px;
+:root {
+  --orange: #ff681e;
+  background: #090a0b;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
 }
-
-.card-inner {
+.wrap {
+  width: min(87%, 1320px);
+  margin: auto;
+}
+header,
+footer,
+.av {
+  background: #090a0b;
+  color: #fafafa;
+}
+header {
   position: relative;
+  z-index: 30;
+  border-bottom: 1px solid #ffffff26;
+}
+.bar,
+.brand,
+nav,
+.links,
+.action,
+.outlineAV,
+.line,
+.strip .wrap,
+.strip .wrap div {
+  display: flex;
+  align-items: center;
+}
+.bar,
+.strip .wrap {
+  justify-content: space-between;
+  height: 82px;
+}
+.brand {
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 19px;
+  gap: 10px;
+}
+.brand img {
+  width: 50px;
+  filter: brightness(0) saturate(100%) invert(51%) sepia(88%) saturate(2962%)
+    hue-rotate(348deg) brightness(104%);
+}
+nav {
+  gap: 2.4vw;
+  font-size: 15px;
+  color: #ccc;
+}
+nav a.active,
+nav a:hover,
+footer a:hover,
+.av em,
+.av small,
+.line,
+.strip svg,
+.av a:hover:not(.action) {
+  color: var(--orange);
+}
+.bar button {
+  display: none;
+}
+.action,
+.outlineAV,
+.line {
+  display: inline-flex;
+  gap: 15px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.2s;
+}
+.action,
+.outlineAV {
+  padding: 15px 22px;
+  border-radius: 6px;
+}
+.action {
+  background: var(--orange);
+  color: #100b07;
+}
+.action:hover {
+  background: #ff894c;
+  transform: translateY(-2px);
+}
+.bar .action {
+  padding: 12px 18px;
+  font-size: 14px;
+}
+.outlineAV {
+  border: 1px solid #ffffff75;
+}
+.flight {
+  background:
+    linear-gradient(
+      90deg,
+      #070809 2%,
+      #08090bec 25%,
+      #090a0b99 47%,
+      transparent 73%
+    ),
+    linear-gradient(0deg, #08090bc9, transparent 45%, #08090b33),
+    url(/flight.webp) center 49% / cover;
+  display: flex;
+  min-height: clamp(570px, 75vh, 860px);
+  padding: 78px 0;
+}
+.av h1,
+.av h2 {
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.04;
+  margin: 24px 0;
+  font-size: clamp(42px, 5.5vw, 86px);
+  text-wrap: balance;
+}
+.av .flight h1 {
+  font-size: clamp(54px, 6.65vw, 108px);
+}
+.av h2 {
+  font-size: clamp(36px, 4vw, 64px);
+}
+.av h3 {
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+.av em {
+  font-style: normal;
+}
+.av small,
+figcaption {
+  font: 600 12px/1.6 monospace;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.av small:before {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 2px;
+  background: currentColor;
+  vertical-align: middle;
+  margin-right: 12px;
+}
+.av p {
+  font-size: clamp(17px, 1.34vw, 21px);
+  color: #c5c6c8;
+  line-height: 1.65;
+  max-width: 720px;
+  margin: 18px 0 32px;
+}
+.flight p {
+  max-width: min(46%, 570px);
+}
+.links {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.strip {
+  border-block: 1px solid #333;
+  background: #101113;
+}
+.strip .wrap {
+  height: 106px;
+}
+.strip .wrap div {
+  gap: 16px;
+  font-size: clamp(16px, 1.45vw, 23px);
+  width: 33%;
+  justify-content: center;
+}
+.strip .wrap div + div {
+  border-left: 1px solid #444;
+}
+.strip svg {
+  width: 30px;
+  height: 30px;
+}
+.blockAV {
+  padding: clamp(56px, 7vw, 110px) 0;
+  border-bottom: 1px solid #303030;
+}
+.split,
+.team,
+.rowAV {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6%;
+}
+.av figure,
+.av form,
+.flow li {
+  padding: 24px;
+  background: #131416;
+  border: 1px solid #303135;
+  border-radius: 10px;
+}
+.av figure img {
   width: 100%;
-  height: 100%;
-  transform-style: preserve-3d;
-  transition: transform 0.6s;
 }
-
-.card-flip:hover .card-inner {
-  transform: rotateY(180deg);
+figcaption {
+  margin-top: 15px;
+  color: #aaa;
+  font-size: 10px;
 }
-
-.card-front,
-.card-back {
+.rowAV {
+  border-top: 1px solid #333;
+  padding: 24px 0;
+}
+.rowAV p {
+  margin: 0;
+}
+.flow {
+  max-width: 720px;
+}
+.flow li {
+  position: relative;
+  margin: 28px 0;
+  padding: 15px;
+}
+.flow li + li:before {
+  content: "↓";
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  backface-visibility: hidden;
-  border-radius: 0.75rem; /* Tailwind rounded-xl */
+  top: -27px;
+  color: var(--orange);
 }
-
-.card-back {
-  transform: rotateY(180deg);
+.flow em {
+  margin-right: 18px;
+}
+.team {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.team img {
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 7px;
+  margin-bottom: 16px;
+}
+.av input,
+.av select,
+.av textarea {
+  display: block;
+  background: #090a0b;
+  color: white;
+  border: 1px solid #555;
+  padding: 12px;
+  width: 100%;
+  margin: 6px 0 20px;
+  border-radius: 5px;
+}
+footer {
+  padding: 55px 0;
+  color: #aaa;
+  font-size: 14px;
+}
+footer .links {
+  margin-bottom: 28px;
+  gap: 22px;
+}
+footer .links:first-child {
+  text-transform: capitalize;
+  color: white;
+}
+:focus-visible {
+  outline: 3px solid #ff9e68;
+  outline-offset: 4px;
+}
+@media (max-width: 960px) {
+  .bar button {
+    display: block;
+  }
+  .bar .action {
+    margin-left: auto;
+    margin-right: 16px;
+  }
+  nav {
+    display: none;
+  }
+  nav.opened {
+    display: grid;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 24px 7%;
+    gap: 22px;
+    background: #101112;
+  }
+  .team {
+    grid-template-columns: 1fr 1fr;
+  }
+  .split,
+  .rowAV {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .strip .wrap div {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+    font-size: 14px;
+  }
+}
+@media (max-width: 680px) {
+  .wrap {
+    width: 90%;
+  }
+  .brand {
+    font-size: 13px;
+    gap: 5px;
+    letter-spacing: 1px;
+  }
+  .brand img {
+    width: 33px;
+  }
+  .bar {
+    height: 68px;
+  }
+  .bar .action {
+    font-size: 12px;
+    padding: 10px;
+    gap: 4px;
+    margin-right: 10px;
+  }
+  .flight {
+    background:
+      linear-gradient(0deg, #090a0b 45%, transparent 85%),
+      url(/flight.webp) 85% top/auto 58% no-repeat;
+    padding: 235px 0 46px;
+  }
+  .flight p {
+    max-width: none;
+  }
+  .av .flight h1 {
+    font-size: 11.6vw;
+  }
+  .av small {
+    font-size: 10px;
+    letter-spacing: 0.07em;
+  }
+  .av small:before {
+    width: 14px;
+    margin-right: 7px;
+  }
+  .links {
+    gap: 10px;
+  }
+  .action,
+  .outlineAV {
+    font-size: 13px;
+    padding: 13px;
+    gap: 7px;
+  }
+  .strip .wrap div {
+    font-size: 12px;
+    padding: 0 6px;
+  }
+  .team h3 {
+    font-size: 17px;
+  }
+  .av figure {
+    padding: 10px;
+  }
+  .av h1 {
+    overflow-wrap: anywhere;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
 }

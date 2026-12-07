@@ -119,9 +119,9 @@ export default function Gallery() {
   };
 
   const itemVariants = {
-    visible: { opacity: 1, y: 0, x: 0, transition: { duration: 1.0, ease: [0.17, 0.55, 0.55, 1] } },
-    enterFromLeft: { opacity: 0, x: -200, y: 0, transition: { duration: 1.0, ease: [0.17, 0.55, 0.55, 1] } },
-    enterFromRight: { opacity: 0, x: 200, y: 0, transition: { duration: 1.0, ease: [0.17, 0.55, 0.55, 1] } },
+    visible: { opacity: 1, y: 0, x: 0, transition: { duration: 1.0, ease: [0.17, 0.55, 0.55, 1] as const } },
+    enterFromLeft: { opacity: 0, x: 0, y: 0, transition: { duration: 1.0, ease: [0.17, 0.55, 0.55, 1] as const } },
+    enterFromRight: { opacity: 0, x: 0, y: 0, transition: { duration: 1.0, ease: [0.17, 0.55, 0.55, 1] as const } },
   };
 
   const lightboxVariants = {
@@ -212,24 +212,10 @@ export default function Gallery() {
                 style={{ perspective: 600 }}
                 whileHover={{
                   scale: 1.05,
-                  rotateX: (event) => {
-                    const rect = event.currentTarget.getBoundingClientRect();
-                    const y = event.clientY - rect.top;
-                    const midY = rect.height / 2;
-                    const tilt = (y - midY) / midY * 5;
-                    return tilt;
-                  },
-                  rotateY: (event) => {
-                    const rect = event.currentTarget.getBoundingClientRect();
-                    const x = event.clientX - rect.left;
-                    const midX = rect.width / 2;
-                    const tilt = (midX - x) / midX * 5;
-                    return tilt;
-                  },
                   boxShadow: "0 10px 20px rgba(79, 70, 229, 0.4)", // Added a glowing shadow
                   transition: { duration: 0.2 },
                 }}
-                onMouseLeave={{ rotateX: 0, rotateY: 0, boxShadow: "0 4px 6px rgba(0, 0, 0, 0.1)" }}
+
               >
                 <div className="relative h-72 bg-gray-900 overflow-hidden flex items-center justify-center">
                   <img
